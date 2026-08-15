@@ -1,0 +1,19 @@
+{
+  "name": "NULLWAVE \u2014 C++ for Unreal Engine",
+  "short_name": "NULLWAVE",
+  "description": "A synthwave RPG for learning C++ for Unreal Engine.",
+  "id": "/nullwave/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07020F",
+  "theme_color": "#07020F",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
